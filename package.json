@@ -1,0 +1,58 @@
+{
+  "name": "bookshop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "lint:css": "stylelint \"src/**/*.{css,scss}\"",
+    "format": "prettier -w \"src/**/*.{js,mjs,scss,css,html,md,json}\"",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "autoprefixer": "^10.4.21",
+    "babel-loader": "^9.2.1",
+    "core-js": "^3.46.0",
+    "css-loader": "^7.1.2",
+    "css-minimizer-webpack-plugin": "^7.0.2",
+    "dotenv-webpack": "^8.1.1",
+    "html-webpack-plugin": "^5.6.4",
+    "husky": "^9.1.7",
+    "image-minimizer-webpack-plugin": "^4.1.4",
+    "lint-staged": "^16.2.6",
+    "mini-css-extract-plugin": "^2.9.4",
+    "postcss": "^8.5.6",
+    "postcss-loader": "^8.2.0",
+    "prettier": "^3.3.3",
+    "sass": "^1.93.3",
+    "sass-loader": "^16.0.6",
+    "stylelint": "^16.13.0",
+    "stylelint-config-standard": "^36.0.0",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "lint-staged": {
+    "src/**/*.{css,scss}": [
+      "stylelint --fix",
+      "prettier -w"
+    ],
+    "src/**/*.{js,mjs,html,md,json}": [
+      "prettier -w"
+    ]
+  },
+  "browserslist": [
+    "last 2 Chrome versions",
+    "last 2 Firefox versions",
+    "last 2 Edge versions",
+    "last 2 Safari versions"
+  ],
+  "dependencies": {
+    "html-loader": "^5.1.0",
+    "style-loader": "^4.0.0"
+  }
+}

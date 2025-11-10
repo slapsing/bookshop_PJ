@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <title>Bookshop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+</head>
+<body class="app">
+<header class="header">
+    <div class="header__inner">
+        <div class="header__logo">Bookshop</div>
+
+        <nav id="main-nav" class="header__nav" aria-label="Main navigation">
+            <a href="#" class="header__link">Books</a>
+            <a href="#" class="header__link">Audiobooks</a>
+            <a href="#" class="header__link">Stationery &amp; gifts</a>
+            <a href="#" class="header__link">Blog</a>
+        </nav>
+
+        <div class="header__actions">
+            <button class="header__btn" type="button" aria-label="Search"></button>
+            <button class="header__btn" type="button" aria-label="Profile"></button>
+            <button class="header__btn header__btn--cart" type="button" aria-label="Cart"></button>
+
+            <button class="header__burger" type="button" aria-label="Open menu" aria-controls="main-nav"
+                    aria-expanded="false">
+                <span class="header__burger-bar" aria-hidden="true"></span>
+                <span class="header__burger-bar" aria-hidden="true"></span>
+                <span class="header__burger-bar" aria-hidden="true"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="page">
+    <section class="hero" aria-label="Promotions"></section>
+
+    <section class="catalog" aria-label="Book catalog">
+        <aside class="catalog__sidebar" aria-label="Book categories"></aside>
+        <div class="catalog__content" aria-label="Books list"></div>
+    </section>
+</main>
+</body>
+</html>

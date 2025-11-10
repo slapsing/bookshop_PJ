@@ -1,0 +1,99 @@
+:root {
+  /* ===== Шрифты ===== */
+  --font-sans: "Montserrat", system-ui, -apple-system, "Segoe UI",
+  Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji",
+  "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+
+  /* ===== Цвета ===== */
+  --color-bg: #FFFFFF;
+  --color-text: #1C2A39;
+  --color-text-gray: #5C6A79;
+
+  --color-accent: #4C3DB2;
+  --color-accent-2: #756AD3;
+  --color-promo-top: #9E98DC;
+  --color-promo-bottom: #FF8FE6;
+  --color-sidebar-bg: #EFEEF6;
+
+  --color-star-active: #F2C94C;
+  --color-star-inactive: #EEEDF5;
+
+  --color-chip: #EFEFF4;
+  --color-border-soft: rgba(0, 0, 0, 0.08);
+  --color-separator: rgba(0, 0, 0, 0.06);
+
+  --fs-header-logo: 24px;
+  --fs-nav: 10px;
+  --fs-cat-active: 16px;
+  --fs-cat: 12px;
+  --fs-book-title: 16px;
+  --fs-book-meta: 12px;
+  --fs-book-price: 14px;
+
+
+  --radius-0: 0;
+  --radius-8: 8px;
+  --radius-12: 12px;
+
+  --shadow-none: none;
+  --shadow-soft: 0 10px 20px rgba(53, 49, 84, 0.14);
+  --shadow-cover: 0 18px 28px rgba(53, 49, 84, 0.18);
+  --shadow-flyout: 0 12px 28px rgba(28, 42, 57, 0.18);
+
+
+  --container-max: 1200px;
+
+  --hero-max: 1120px;
+  --hero-radius: 12px;
+
+  --sidebar-w: 416px;
+  --sidebar-h: 710px;
+  --sidebar-pad-x: 24px;
+
+  --book-card-w: 424px;
+  --book-card-h: 300px;
+  --book-cover-w: 180px;
+  --book-cover-h: 260px;
+
+  --books-gap-col: 76px;
+  --books-gap-row: 96px;
+
+
+  --space-2: 2px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-56: 56px;
+  --space-76: 76px;
+  --space-96: 96px;
+  --space-180: 180px;
+
+  /* ===== Z-index ===== */
+  --z-header: 20;
+  --z-hero: 1;
+  --z-hero-promos: 3;
+  --z-sidebar: 2;
+  --z-books: 3;
+  --z-minicart: 40;
+
+
+  --easing-smooth: cubic-bezier(.2, .6, .2, 1);
+  --t-fast: .15s var(--easing-smooth);
+  --t-slow: .45s var(--easing-smooth);
+
+
+  --books-shift: 32px;
+}
+
+
+$break-lg: 1200px;
+$break-md: 900px;
+$break-sm: 600px;
+
+
+@mixin font-sans {
+  font-family: var(--font-sans);
+}
